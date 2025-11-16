@@ -1,0 +1,73 @@
+import { Link } from "wouter";
+import { ArrowLeft } from "lucide-react";
+
+export default function Work() {
+  const videos = [
+    {
+      id: "233215970",
+      title: "Project One",
+      description: "A showcase of storytelling and production excellence",
+    },
+    {
+      id: "116574737",
+      title: "Project Two",
+      description: "Demonstrating creative vision and technical mastery",
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-background text-foreground">
+      {/* Header */}
+      <header className="border-b border-border">
+        <div className="container py-6">
+          <Link href="/">
+            <a className="inline-flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors">
+              <ArrowLeft className="w-4 h-4" />
+              Back
+            </a>
+          </Link>
+        </div>
+      </header>
+
+      {/* Main Content */}
+      <main className="container py-16">
+        <div className="mb-12">
+          <h1 className="text-4xl font-bold mb-4">Work</h1>
+          <p className="text-lg text-muted-foreground">
+            A selection of projects that showcase storytelling, production leadership, and creative vision.
+          </p>
+        </div>
+
+        {/* Video Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+          {videos.map((video) => (
+            <div key={video.id} className="space-y-4">
+              <div className="aspect-video bg-muted rounded-lg overflow-hidden">
+                <iframe
+                  src={`https://player.vimeo.com/video/${video.id}`}
+                  width="100%"
+                  height="100%"
+                  frameBorder="0"
+                  allow="autoplay; fullscreen; picture-in-picture"
+                  allowFullScreen
+                  className="w-full h-full"
+                />
+              </div>
+              <div>
+                <h2 className="text-2xl font-semibold mb-2">{video.title}</h2>
+                <p className="text-muted-foreground">{video.description}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </main>
+
+      {/* Footer */}
+      <footer className="border-t border-border mt-20">
+        <div className="container py-8 text-center text-sm text-muted-foreground">
+          <p>&copy; 2024 Jason Vega Toledo. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+  );
+}

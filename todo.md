@@ -1,0 +1,12 @@
+# Jason Vega Toledo Portfolio - TODO
+
+## Features
+- [x] Homepage with hero section and featured work
+- [x] Work/Portfolio page with embedded Vimeo videos
+- [x] About page with biography text
+- [x] Navigation menu
+- [x] Responsive design for mobile and desktop
+- [x] Professional styling and typography
+- [x] Footer with contact/social links
+
+## Completed
