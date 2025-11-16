@@ -12,3 +12,4 @@
 ## Completed
 - [x] Add phone number and email to About page
 - [x] Rename project titles to ESPN Creative Works spots and ESPN Quick Hits
+- [x] Add commercial work section to Work page

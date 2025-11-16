@@ -60,6 +60,27 @@ export default function Work() {
             </div>
           ))}
         </div>
+
+        {/* Commercial Work Section */}
+        <div className="mt-20 pt-20 border-t border-border space-y-8">
+          <div>
+            <h2 className="text-3xl font-bold mb-4">Commercial Work</h2>
+            <p className="text-lg text-muted-foreground mb-8">
+              A curated collection of commercial and branded content.
+            </p>
+          </div>
+          <div className="aspect-video bg-muted rounded-lg overflow-hidden">
+            <iframe
+              src="https://player.vimeo.com/video/user3231220/genreel"
+              width="100%"
+              height="100%"
+              frameBorder="0"
+              allow="autoplay; fullscreen; picture-in-picture"
+              allowFullScreen
+              className="w-full h-full"
+            />
+          </div>
+        </div>
       </main>
 
       {/* Footer */}
