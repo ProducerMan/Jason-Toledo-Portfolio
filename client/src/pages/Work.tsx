@@ -81,6 +81,27 @@ export default function Work() {
             </a>
           </div>
         </div>
+
+        {/* Rigging Reel Section */}
+        <div className="mt-12 space-y-8">
+          <div>
+            <h2 className="text-3xl font-bold mb-4">Rigging Reel</h2>
+            <p className="text-lg text-muted-foreground mb-8">
+              Technical expertise in rigging and 3D production.
+            </p>
+            <a
+              href="https://vimeo.com/user3231220/riggingreel"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-6 py-3 bg-accent text-accent-foreground rounded-lg hover:opacity-90 transition-opacity font-semibold"
+            >
+              View Rigging Reel on Vimeo
+              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+              </svg>
+            </a>
+          </div>
+        </div>
       </main>
 
       {/* Footer */}
