@@ -59,6 +59,31 @@ export default function About() {
               Thanks for being here.
             </p>
           </div>
+
+          {/* Contact Section */}
+          <div className="mt-12 pt-12 border-t border-border space-y-4">
+            <h2 className="text-2xl font-semibold">Get in Touch</h2>
+            <div className="space-y-3">
+              <div>
+                <p className="text-sm text-muted-foreground mb-1">Phone</p>
+                <a
+                  href="tel:917-531-4483"
+                  className="text-lg text-accent hover:text-accent/80 transition-colors"
+                >
+                  917-531-4483
+                </a>
+              </div>
+              <div>
+                <p className="text-sm text-muted-foreground mb-1">Email</p>
+                <a
+                  href="mailto:jay.vega3d@gmail.com"
+                  className="text-lg text-accent hover:text-accent/80 transition-colors"
+                >
+                  jay.vega3d@gmail.com
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
       </main>
 

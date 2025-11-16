@@ -10,3 +10,4 @@
 - [x] Footer with contact/social links
 
 ## Completed
+- [x] Add phone number and email to About page
