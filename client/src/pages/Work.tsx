@@ -83,7 +83,7 @@ export default function Work() {
         </div>
 
         {/* Rigging Reel Section */}
-        <div className="mt-12 space-y-8">
+        <div className="mt-20 pt-20 border-t border-border space-y-8">
           <div>
             <h2 className="text-3xl font-bold mb-4">Rigging Reel</h2>
             <p className="text-lg text-muted-foreground mb-8">
