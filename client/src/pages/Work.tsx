@@ -5,12 +5,12 @@ export default function Work() {
   const videos = [
     {
       id: "233215970",
-      title: "Project One",
+      title: "ESPN Creative Works Spots",
       description: "A showcase of storytelling and production excellence",
     },
     {
       id: "116574737",
-      title: "Project Two",
+      title: "ESPN Quick Hits",
       description: "Demonstrating creative vision and technical mastery",
     },
   ];
